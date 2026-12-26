@@ -1,0 +1,9 @@
+{
+  "name": "boss-studio",
+  "displayName": "BOSS Creator Studio",
+  "version": "1.2.0",
+  "description": "Check YouTube Shorts captions, test title and cover text, and connect retention drops to the exact lines viewers saw.",
+  "author": {
+    "name": "BOSS AI Studio"
+  }
+}
